@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+}
+:root {
+  --blue: #f8efba;
+  --green: #58b19f;
+  --red: #2c2c54;
+  --white: #ffffff;
+}
+body {
+  /* background-image: linear-gradient(rgb(207, 25, 25),rgb(24, 208, 221),rgb(6, 94, 195)),url(image3.jpg); */
+  background-color: var(--blue);
+  position: fixed;
+  background-repeat: no-repeat;
+  height: 100%;
+}
+
+.header {
+  position: fixed;
+  background-color: var(--green);
+  top: 0;
+  left: 0;
+  padding: 20px 10px;
+  width: 100%;
+  height: 5rem;
+  display: flex;
+  justify-content: space-between;
+}
+.logo {
+  font-size: 25px;
+  color: var(--red);
+  text-decoration: none;
+  margin-left: 50px;
+}
+.navbar a {
+  font-size: 18px;
+  color: var(--red);
+  text-decoration: none;
+  font-weight: 500;
+  transition: ease-in-out 0.6s;
+  margin-right: 50px;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  color: var(--white);
+}
+.content {
+  margin-top: 10rem;
+  margin-left: 3rem;
+  float: left;
+}
+.content h1 {
+  font-size: 3em;
+  color: var(--red);
+  margin-left: 2rem;
+  margin-bottom: 10px;
+}
+.content pre {
+  font-size: 20px;
+  color: var(--red);
+}
+.content button {
+  font-size: 1em;
+  margin-left: 2rem;
+  padding: 1em;
+  border: 1px solid transparent;
+  border-radius: 1.7em;
+  background-color: var(--green);
+  transition: ease-in-out 0.6s;
+}
+.content button:hover {
+  background-color: var(--red);
+  color: var(--white);
+}
+.content button a {
+  color: var(--white);
+  font-size: 20px;
+  text-decoration: none;
+  padding: 2em;
+}
+.footer {
+
+  background-color: var(--green);
+  border: 2px solid var(--green);
+  border-left: none;
+  border-bottom: none;
+  border-right: none;
+  padding: 10px;
+  margin-top: 75%;
+  height: 200px;
+  width: 300%;
+}
+.footer h4 {
+  margin-top: 10px;
+  margin-left: 4em;
+  color: var(--red);
+  font-size: 20px;
+  display: inline-block;
+}
+.footer pre {
+  color: var(--red);
+  margin-left: 3em;
+  margin-top: 10px;
+}
+.footer i {
+float: left;
+  margin-top: 10px;
+  margin-left: 8em;
+  color: var(--red);
+  font-size: 22px;
+}
+.footer i a {
+  text-decoration: none;
+}
